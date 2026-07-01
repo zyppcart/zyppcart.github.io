@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ZyppCart — Bid Live. Cop It Cheap. Canada Wide.</title>
+<title>ZyppCart — Canada's Auction Marketplace | Bid Live. Win Big.</title>
 <meta name="description" content="ZyppCart — Canadian auction drops on HiBid. Electronics, watches, gear. Live bidding, real deals, shipped Canada-wide.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
@@ -91,41 +91,40 @@
 
   /* ===== HERO ===== */
   .hero{
-    padding:80px 5% 60px;
-    display:grid;grid-template-columns:1.15fr 0.85fr;
-    gap:50px;align-items:center;
-    max-width:1440px;margin:0 auto;
-    position:relative;
+    padding:100px 5% 80px;
+    display:flex;flex-direction:column;
+    align-items:center;text-align:center;
+    max-width:1100px;margin:0 auto;
   }
   .sticker{
     display:inline-flex;align-items:center;gap:8px;
     background:var(--black);border:2px solid var(--green);
     color:var(--green);font-family:'Space Mono',monospace;
     font-size:11px;font-weight:700;letter-spacing:2px;
-    padding:7px 14px;transform:rotate(-2deg);
-    margin-bottom:24px;
+    padding:7px 14px;transform:rotate(-1deg);
+    margin-bottom:28px;
   }
   .hero h1{
-    font-size:clamp(42px,6vw,82px);
+    font-size:clamp(46px,7vw,90px);
     line-height:0.96;letter-spacing:-2px;
-    margin-bottom:22px;color:var(--white);
+    margin-bottom:24px;color:var(--white);
   }
   .hero h1 .hl{
     color:var(--black);background:var(--green);
-    padding:0 10px;display:inline-block;
+    padding:0 14px;display:inline-block;
     box-shadow:6px 6px 0 var(--black3);
   }
   .hero p{
-    font-size:17px;line-height:1.6;color:var(--grey);
-    max-width:460px;margin-bottom:32px;
+    font-size:18px;line-height:1.65;color:var(--grey);
+    max-width:580px;margin-bottom:36px;
   }
-  .hero-actions{display:flex;gap:14px;flex-wrap:wrap;}
+  .hero-actions{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;}
   .btn-brut{
     font-family:'Archivo Black',sans-serif;font-size:14px;
-    padding:18px 28px;border:3px solid var(--black);
+    padding:18px 32px;border:3px solid var(--black);
     display:inline-flex;align-items:center;gap:10px;
     transition:transform .12s, box-shadow .12s;
-    cursor:pointer;
+    cursor:pointer;text-transform:uppercase;
   }
   .btn-green{
     background:var(--green);color:var(--black);
@@ -139,44 +138,17 @@
   }
   .btn-out:hover{transform:translate(3px,3px);box-shadow:3px 3px 0 var(--green);}
 
-  /* DROP PANEL (scoreboard) */
-  .panel{
-    background:var(--black2);
-    border:3px solid var(--green);
-    box-shadow:9px 9px 0 var(--green-deep);
-    padding:0;
-  }
-  .panel-head{
-    background:var(--green);color:var(--black);
-    font-family:'Space Mono',monospace;font-weight:700;
-    font-size:11px;letter-spacing:2px;
-    padding:11px 18px;
-    display:flex;justify-content:space-between;align-items:center;
-  }
-  .panel-row{
-    display:flex;justify-content:space-between;align-items:center;
-    padding:16px 18px;border-bottom:2px solid var(--line);
-  }
-  .panel-row:last-child{border-bottom:none;}
-  .pr-item{font-size:14px;font-weight:600;color:var(--white);}
-  .pr-meta{font-family:'Space Mono',monospace;font-size:10.5px;color:var(--grey);margin-top:3px;}
-  .pr-bid{
-    font-family:'Space Mono',monospace;font-weight:700;
-    color:var(--green);font-size:16px;
-  }
-
   /* ===== STAT STRIP ===== */
   .stats{
-    display:grid;grid-template-columns:repeat(4,1fr);
+    display:grid;grid-template-columns:repeat(3,1fr);
     border-top:3px solid var(--green);border-bottom:3px solid var(--green);
-    max-width:1440px;margin:0 auto;
   }
   .stat{
-    padding:30px 20px;text-align:center;
+    padding:32px 20px;text-align:center;
     border-right:2px solid var(--line);
   }
   .stat:last-child{border-right:none;}
-  .stat .n{font-family:'Archivo Black',sans-serif;font-size:34px;color:var(--green);}
+  .stat .n{font-family:'Archivo Black',sans-serif;font-size:36px;color:var(--green);}
   .stat .l{font-family:'Space Mono',monospace;font-size:10.5px;color:var(--grey);letter-spacing:0.5px;margin-top:6px;}
 
   /* ===== SECTION ===== */
@@ -203,17 +175,11 @@
   .cat-card{
     background:var(--black2);border:2px solid var(--line);
     padding:26px 14px;text-align:center;
-    transition:all .15s;cursor:pointer;
+    transition:all .15s;
   }
-  .cat-card:hover{
-    border-color:var(--green);
-    transform:translate(-3px,-3px);
-    box-shadow:5px 5px 0 var(--green);
-  }
-  .cat-icon{font-size:28px;margin-bottom:10px;}
-  .cat-name{font-family:'Archivo Black',sans-serif;font-size:12px;color:var(--white);margin-bottom:4px;}
+  .cat-name{font-family:'Archivo Black',sans-serif;font-size:12px;color:var(--white);margin-top:10px;margin-bottom:6px;}
+  .cat-icon{font-size:28px;}
   .cat-tag{font-family:'Space Mono',monospace;font-size:9px;color:var(--grey);}
-  .cat-tag.live{color:var(--green);}
 
   /* ===== HOW IT WORKS ===== */
   .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;}
@@ -224,41 +190,54 @@
   .step-num{
     font-family:'Archivo Black',sans-serif;font-size:38px;
     color:var(--green);line-height:1;margin-bottom:14px;
-    -webkit-text-stroke:0;
   }
   .step h3{font-family:'Archivo Black',sans-serif;font-size:14px;color:var(--white);margin-bottom:8px;}
   .step p{font-size:13px;color:var(--grey);line-height:1.55;}
 
-  /* ===== DUAL ===== */
-  .dual{display:grid;grid-template-columns:1fr 1fr;gap:18px;}
-  .dual-card{
-    border:3px solid var(--black3);padding:42px 36px;
-    position:relative;
+  /* ===== AUCTION FOCUS CARD ===== */
+  .auction-card{
+    background:var(--green);color:var(--black);
+    border:3px solid var(--black);
+    box-shadow:10px 10px 0 var(--black2);
+    padding:52px 48px;
+    display:grid;grid-template-columns:1fr 1fr;
+    gap:40px;align-items:center;
   }
-  .dual-card.a{background:var(--green);color:var(--black);box-shadow:8px 8px 0 var(--black2);}
-  .dual-card.b{background:var(--black2);color:var(--white);border-color:var(--green);box-shadow:8px 8px 0 var(--green-deep);}
-  .dual-tag{
-    font-family:'Space Mono',monospace;font-size:11px;font-weight:700;
-    letter-spacing:2px;padding:5px 12px;display:inline-block;margin-bottom:18px;
+  .auction-card h3{
+    font-family:'Archivo Black',sans-serif;
+    font-size:clamp(28px,3.5vw,42px);
+    letter-spacing:-1px;margin-bottom:16px;
+    line-height:1;
   }
-  .dual-card.a .dual-tag{background:var(--black);color:var(--green);}
-  .dual-card.b .dual-tag{background:var(--green);color:var(--black);}
-  .dual-card h3{font-size:30px;margin-bottom:12px;letter-spacing:-1px;}
-  .dual-card p{font-size:14.5px;line-height:1.6;margin-bottom:24px;}
-  .dual-card.a p{color:#1A1A1A;}
-  .dual-card.b p{color:var(--grey);}
-  .dual-list{list-style:none;margin-bottom:28px;}
-  .dual-list li{font-size:13.5px;font-weight:600;padding:7px 0;display:flex;gap:10px;}
-  .dual-card.a .dual-list li::before{content:'▸';font-weight:900;}
-  .dual-card.b .dual-list li::before{content:'▸';color:var(--green);font-weight:900;}
+  .auction-card p{font-size:15px;line-height:1.6;color:#1A1A1A;margin-bottom:24px;}
+  .auction-list{list-style:none;margin-bottom:32px;}
+  .auction-list li{
+    font-size:14px;font-weight:700;padding:8px 0;
+    display:flex;gap:10px;
+    border-bottom:1px solid rgba(0,0,0,0.1);
+  }
+  .auction-list li:last-child{border-bottom:none;}
+  .auction-list li::before{content:'▸';font-weight:900;}
+  .auction-right{text-align:center;}
+  .bid-badge{
+    font-family:'Archivo Black',sans-serif;
+    font-size:clamp(60px,8vw,100px);
+    line-height:1;color:var(--black);
+    border:4px solid var(--black);
+    width:200px;height:200px;
+    border-radius:50%;
+    display:flex;align-items:center;justify-content:center;
+    margin:0 auto 20px;
+    background:var(--black);color:var(--green);
+    box-shadow:6px 6px 0 rgba(0,0,0,0.3);
+  }
+  .bid-label{font-family:'Space Mono',monospace;font-size:12px;font-weight:700;letter-spacing:2px;}
 
   /* ===== SHIPPING ===== */
   .ship-section{background:var(--black2);border-top:3px solid var(--green);border-bottom:3px solid var(--green);}
   .ship-grid{display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:start;}
   .ship-feature{display:flex;gap:14px;margin-bottom:20px;}
-  .ship-feature .mark{
-    font-family:'Archivo Black',sans-serif;color:var(--green);font-size:18px;
-  }
+  .ship-feature .mark{font-family:'Archivo Black',sans-serif;color:var(--green);font-size:18px;}
   .ship-feature p{font-size:13.5px;color:var(--grey);line-height:1.6;}
   .ship-feature strong{color:var(--white);}
   .receipt{
@@ -305,14 +284,13 @@
 
   /* ===== RESPONSIVE ===== */
   @media (max-width:980px){
-    .hero{grid-template-columns:1fr;padding-top:50px;}
     .cat-grid{grid-template-columns:repeat(3,1fr);}
     .steps{grid-template-columns:repeat(2,1fr);}
-    .dual{grid-template-columns:1fr;}
+    .auction-card{grid-template-columns:1fr;}
     .ship-grid{grid-template-columns:1fr;}
     .footer-grid{grid-template-columns:1fr 1fr;}
-    .stats{grid-template-columns:repeat(2,1fr);}
-    .stat{border-bottom:2px solid var(--line);}
+    .stats{grid-template-columns:repeat(3,1fr);}
+    .bid-badge{width:150px;height:150px;font-size:60px;}
   }
   @media (max-width:640px){
     nav{padding:0 5%;}
@@ -320,6 +298,8 @@
     .cat-grid{grid-template-columns:repeat(2,1fr);}
     .steps{grid-template-columns:1fr;}
     .footer-grid{grid-template-columns:1fr;}
+    .stats{grid-template-columns:1fr;}
+    .stat{border-right:none;border-bottom:2px solid var(--line);}
   }
   @media (prefers-reduced-motion: reduce){
     .marquee,.blip{animation:none;}
@@ -331,14 +311,14 @@
 <!-- MARQUEE -->
 <div class="marquee-wrap">
   <div class="marquee">
-    <span>⚡ NEW LOTS DROP WEEKLY</span>
-    <span>⚡ SHIPS CANADA-WIDE — STALLION EXPRESS</span>
-    <span>⚡ 10% PREMIUM — LOWEST ON HIBID</span>
-    <span>⚡ MISSISSAUGA, ON — 100% CANADIAN</span>
-    <span>⚡ NEW LOTS DROP WEEKLY</span>
-    <span>⚡ SHIPS CANADA-WIDE — STALLION EXPRESS</span>
-    <span>⚡ 10% PREMIUM — LOWEST ON HIBID</span>
-    <span>⚡ MISSISSAUGA, ON — 100% CANADIAN</span>
+    <span>⚡ NEW AUCTIONS EVERY WEEK</span>
+    <span>⚡ SHIPS CANADA-WIDE — FAST AND TRACKED</span>
+    <span>⚡ MISSISSAUGA, ON — 100% CANADIAN SELLER</span>
+    <span>⚡ ZERO HIDDEN FEES — TRANSPARENT EVERY TIME</span>
+    <span>⚡ NEW AUCTIONS EVERY WEEK</span>
+    <span>⚡ SHIPS CANADA-WIDE — FAST AND TRACKED</span>
+    <span>⚡ MISSISSAUGA, ON — 100% CANADIAN SELLER</span>
+    <span>⚡ ZERO HIDDEN FEES — TRANSPARENT EVERY TIME</span>
   </div>
 </div>
 
@@ -346,7 +326,7 @@
 <nav>
   <a href="#" class="logo"><span class="dot"></span>ZYPPCART</a>
   <div class="nav-links">
-    <a href="#categories">Drops</a>
+    <a href="#categories">Categories</a>
     <a href="#how">How It Works</a>
     <a href="#shipping">Shipping</a>
     <a href="#contact">Contact</a>
@@ -358,97 +338,70 @@
 
 <!-- HERO -->
 <section class="hero">
-  <div>
-    <div class="sticker">● LIVE ON HIBID CANADA</div>
-    <h1>cop it<br>before it's<br><span class="hl">gone fr</span></h1>
-    <p>Real auctions. Real prices. Electronics, watches, gear — all live on HiBid, shipped Canada-wide in 2 days. No cap, no hidden fees.</p>
-    <div class="hero-actions">
-      <a href="https://canada.hibid.com" target="_blank" class="btn-brut btn-green">BID LIVE →</a>
-      <a href="#categories" class="btn-brut btn-out">SEE DROPS</a>
-    </div>
-  </div>
-
-  <div class="panel">
-    <div class="panel-head"><span>● CURRENT LOTS</span><span>LIVE</span></div>
-    <div class="panel-row">
-      <div><div class="pr-item">Sony WF-1000XM4</div><div class="pr-meta">12 bids · like new</div></div>
-      <div class="pr-bid">$78</div>
-    </div>
-    <div class="panel-row">
-      <div><div class="pr-item">Galaxy Watch 4</div><div class="pr-meta">8 bids · good condition</div></div>
-      <div class="pr-bid">$64</div>
-    </div>
-    <div class="panel-row">
-      <div><div class="pr-item">Mini Projector</div><div class="pr-meta">5 bids · open box</div></div>
-      <div class="pr-bid">$41</div>
-    </div>
-    <div class="panel-row">
-      <div><div class="pr-item">JBL Headphones</div><div class="pr-meta">just dropped</div></div>
-      <div class="pr-bid">$1</div>
-    </div>
+  <div class="sticker">● LIVE ON HIBID CANADA</div>
+  <h1>Real deals.<br><span class="hl">Real savings.</span><br>Shipped fast.</h1>
+  <p>ZyppCart runs live auctions on Canada HiBid — electronics, watches, gear and more. Every lot honestly described, shipped Canada-wide, no surprises.</p>
+  <div class="hero-actions">
+    <a href="https://canada.hibid.com" target="_blank" class="btn-brut btn-green">VIEW LIVE AUCTIONS →</a>
+    <a href="#how" class="btn-brut btn-out">HOW IT WORKS</a>
   </div>
 </section>
 
 <!-- STATS -->
 <div class="stats">
-  <div class="stat"><div class="n">10%</div><div class="l">PREMIUM — LOWEST RATE</div></div>
-  <div class="stat"><div class="n">2 DAY</div><div class="l">SHIPPED AFTER PAYMENT</div></div>
-  <div class="stat"><div class="n">CAD</div><div class="l">NO USD, NO CUSTOMS</div></div>
-  <div class="stat"><div class="n">0</div><div class="l">HIDDEN FEES, EVER</div></div>
+  <div class="stat"><div class="n">2 DAY</div><div class="l">SHIPS WITHIN 2 BUSINESS DAYS</div></div>
+  <div class="stat"><div class="n">CAD</div><div class="l">NO USD — NO CUSTOMS FEES</div></div>
+  <div class="stat"><div class="n">$0</div><div class="l">HIDDEN FEES — EVER</div></div>
 </div>
 
 <!-- CATEGORIES -->
 <section class="section" id="categories">
   <div class="sec-head">
-    <div><div class="eyebrow">// SHOP THE DROP</div><h2>what's live rn</h2></div>
-    <a href="https://canada.hibid.com" target="_blank" class="sec-link">all lots →</a>
+    <div><div class="eyebrow">// CATEGORIES</div><h2>what's coming to ZyppCart</h2></div>
+    <a href="https://canada.hibid.com" target="_blank" class="sec-link">see what's live now →</a>
   </div>
   <div class="cat-grid">
-    <div class="cat-card"><div class="cat-icon">🎧</div><div class="cat-name">Earpods</div><div class="cat-tag live">● LIVE</div></div>
-    <div class="cat-card"><div class="cat-icon">⌚</div><div class="cat-name">Watches</div><div class="cat-tag live">● LIVE</div></div>
+    <div class="cat-card"><div class="cat-icon">🎧</div><div class="cat-name">Electronics</div><div class="cat-tag">soon</div></div>
+    <div class="cat-card"><div class="cat-icon">⌚</div><div class="cat-name">Smartwatches</div><div class="cat-tag">soon</div></div>
     <div class="cat-card"><div class="cat-icon">🏋️</div><div class="cat-name">Fitness</div><div class="cat-tag">soon</div></div>
-    <div class="cat-card"><div class="cat-icon">👶</div><div class="cat-name">Baby/Kids</div><div class="cat-tag">soon</div></div>
+    <div class="cat-card"><div class="cat-icon">👶</div><div class="cat-name">Baby & Kids</div><div class="cat-tag">soon</div></div>
     <div class="cat-card"><div class="cat-icon">🏠</div><div class="cat-name">Home</div><div class="cat-tag">soon</div></div>
     <div class="cat-card"><div class="cat-icon">🔧</div><div class="cat-name">Tools</div><div class="cat-tag">soon</div></div>
   </div>
 </section>
 
 <!-- HOW IT WORKS -->
-<section class="section" id="how">
-  <div class="sec-head"><div><div class="eyebrow">// THE PLAY</div><h2>how it works</h2></div></div>
-  <div class="steps">
-    <div class="step"><div class="step-num">01</div><h3>SCOPE IT</h3><p>Browse the lot. Real photos, honest condition, shipping cost shown before you bid anything.</p></div>
-    <div class="step"><div class="step-num">02</div><h3>REGISTER</h3><p>Free HiBid account, card on file. Two minutes, zero commitment.</p></div>
-    <div class="step"><div class="step-num">03</div><h3>BID</h3><p>Last bid standing when the clock hits zero takes the lot. That simple.</p></div>
-    <div class="step"><div class="step-num">04</div><h3>IT SHIPS</h3><p>Paid automatically, packed in 2 days, tracked the whole way to your door.</p></div>
+<section class="section" id="how" style="background:var(--black2);max-width:100%;padding:70px 5%;">
+  <div style="max-width:1440px;margin:0 auto;">
+    <div class="sec-head"><div><div class="eyebrow">// THE PROCESS</div><h2>how it works</h2></div></div>
+    <div class="steps">
+      <div class="step"><div class="step-num">01</div><h3>FIND YOUR LOT</h3><p>Browse live auctions on Canada HiBid. Every item honestly described and photographed — shipping cost shown before you bid.</p></div>
+      <div class="step"><div class="step-num">02</div><h3>REGISTER FREE</h3><p>Create a free HiBid account in two minutes. No commitment, no cost to sign up.</p></div>
+      <div class="step"><div class="step-num">03</div><h3>PLACE YOUR BID</h3><p>Highest bid when the clock hits zero wins. Simple, transparent, no tricks.</p></div>
+      <div class="step"><div class="step-num">04</div><h3>WE SHIP IT</h3><p>Payment processed automatically. Packed and shipped within 2 business days, fully tracked to your door.</p></div>
+    </div>
   </div>
 </section>
 
-<!-- DUAL -->
+<!-- AUCTION FOCUS -->
 <section class="section">
-  <div class="sec-head"><div><div class="eyebrow">// PICK YOUR LANE</div><h2>bid or just buy it</h2></div></div>
-  <div class="dual">
-    <div class="dual-card a">
-      <span class="dual-tag">AUCTION</span>
-      <h3>Bid & Save</h3>
-      <p>Live bidding on HiBid Canada. New drops weekly. Patient ones win big.</p>
-      <ul class="dual-list">
-        <li>10% premium — lowest around</li>
-        <li>Reserve prices, no guessing</li>
-        <li>Shipping shown before you bid</li>
+  <div class="sec-head"><div><div class="eyebrow">// WHY ZYPPCART</div><h2>bid with confidence</h2></div></div>
+  <div class="auction-card">
+    <div>
+      <h3>Canada's honest auction house</h3>
+      <p>We're a Mississauga-based Canadian seller running live auctions weekly on HiBid Canada. Every lot is personally inspected before it goes live.</p>
+      <ul class="auction-list">
+        <li>Every defect shown in photos and description</li>
+        <li>Shipping cost shown upfront before you bid</li>
+        <li>Ships Canada-wide within 2 business days</li>
+        <li>No hidden fees anywhere on your invoice</li>
+        <li>Questions answered within 4 hours</li>
       </ul>
-      <a href="https://canada.hibid.com" target="_blank" class="btn-brut" style="background:var(--black);color:var(--green);border-color:var(--black);box-shadow:5px 5px 0 var(--black2);">VIEW LOTS →</a>
+      <a href="https://canada.hibid.com" target="_blank" class="btn-brut" style="background:var(--black);color:var(--green);border-color:var(--black);box-shadow:5px 5px 0 rgba(0,0,0,0.3);">BID LIVE ON HIBID →</a>
     </div>
-    <div class="dual-card b">
-      <span class="dual-tag">BUY NOW</span>
-      <h3>Skip The Wait</h3>
-      <p>Fixed price catalog dropping soon. Same shipping speed, zero bidding required.</p>
-      <ul class="dual-list">
-        <li>Fixed price, instant checkout</li>
-        <li>Big-box: TVs, fitness, strollers</li>
-        <li>Email list gets first access</li>
-      </ul>
-      <a href="#contact" class="btn-brut btn-green">NOTIFY ME →</a>
+    <div class="auction-right">
+      <div class="bid-badge">🍁</div>
+      <div class="bid-label">100% CANADIAN</div>
     </div>
   </div>
 </section>
@@ -456,23 +409,23 @@
 <!-- SHIPPING -->
 <section class="ship-section" id="shipping">
   <div class="section">
-    <div class="sec-head"><div><div class="eyebrow">// LOGISTICS</div><h2>ships coast to coast</h2></div></div>
+    <div class="sec-head"><div><div class="eyebrow">// SHIPPING</div><h2>coast to coast, Canada-wide</h2></div></div>
     <div class="ship-grid">
       <div>
-        <div class="ship-feature"><span class="mark">+</span><p><strong>No customs, no USD.</strong> Ontario to your door, fully domestic, every time.</p></div>
-        <div class="ship-feature"><span class="mark">+</span><p><strong>Cost shown before you bid.</strong> Real Stallion Express rates, by province, no surprises.</p></div>
-        <div class="ship-feature"><span class="mark">+</span><p><strong>Gone in 2 business days.</strong> Packed fast, tracked the whole way.</p></div>
-        <div class="ship-feature"><span class="mark">+</span><p><strong>Damage? Handled in 48hrs.</strong> Insured automatically over $100.</p></div>
+        <div class="ship-feature"><span class="mark">+</span><p><strong>Ships anywhere in Canada.</strong> From Mississauga, Ontario to your door — fully domestic, no customs, no border fees.</p></div>
+        <div class="ship-feature"><span class="mark">+</span><p><strong>Shipping cost shown before you bid.</strong> Real rates by province displayed on every lot — zero surprises on your invoice.</p></div>
+        <div class="ship-feature"><span class="mark">+</span><p><strong>Packed and shipped in 2 business days.</strong> Every order tracked from our door to yours.</p></div>
+        <div class="ship-feature"><span class="mark">+</span><p><strong>Damage claims handled within 48 hours.</strong> Insurance added on items over $100.</p></div>
       </div>
       <div class="receipt">
-        <div class="receipt-title">SHIPPING RATES (CAD)</div>
-        <div class="receipt-row"><span>ONTARIO</span><span>$8–12</span></div>
-        <div class="receipt-row"><span>QUEBEC</span><span>$10–14</span></div>
-        <div class="receipt-row"><span>MANITOBA/SASK</span><span>$11–15</span></div>
-        <div class="receipt-row"><span>ALBERTA</span><span>$12–16</span></div>
-        <div class="receipt-row"><span>BC</span><span>$12–17</span></div>
-        <div class="receipt-row"><span>MARITIMES</span><span>$13–18</span></div>
-        <div class="receipt-row" style="border-bottom:none;"><span>+ HANDLING</span><span>$3</span></div>
+        <div class="receipt-title">ESTIMATED SHIPPING (CAD)</div>
+        <div class="receipt-row"><span>ONTARIO</span><span>$8 – $12</span></div>
+        <div class="receipt-row"><span>QUEBEC</span><span>$10 – $14</span></div>
+        <div class="receipt-row"><span>MANITOBA / SASK</span><span>$11 – $15</span></div>
+        <div class="receipt-row"><span>ALBERTA</span><span>$12 – $16</span></div>
+        <div class="receipt-row"><span>BRITISH COLUMBIA</span><span>$12 – $17</span></div>
+        <div class="receipt-row"><span>MARITIMES</span><span>$13 – $18</span></div>
+        <div class="receipt-row" style="border-bottom:none;"><span>NORTHWEST TERRITORIES</span><span>$18 – $21</span></div>
       </div>
     </div>
   </div>
@@ -480,8 +433,8 @@
 
 <!-- CTA -->
 <section class="cta-band">
-  <h2>next lot closes soon</h2>
-  <p>New auctions drop weekly on HiBid Canada under ZyppCart. Register free, place your first bid tonight.</p>
+  <h2>Next auction starts soon</h2>
+  <p>New lots drop weekly on Canada HiBid under ZyppCart. Register free and start bidding today.</p>
   <a href="https://canada.hibid.com" target="_blank" class="btn-brut">BID LIVE ON HIBID →</a>
 </section>
 
@@ -490,30 +443,30 @@
   <div class="footer-grid">
     <div class="footer-brand">
       <a href="#" class="logo"><span class="dot"></span>ZYPPCART</a>
-      <p>Canadian auction house, Mississauga ON. Live on HiBid Canada, shipped nationwide via Stallion Express.</p>
+      <p>Canadian auction house based in Mississauga, Ontario. Live auctions on HiBid Canada, shipped nationwide.</p>
     </div>
     <div class="footer-col">
-      <h4>SHOP</h4>
-      <a href="https://canada.hibid.com" target="_blank">Live Auctions</a>
+      <h4>AUCTIONS</h4>
+      <a href="https://canada.hibid.com" target="_blank">Live on HiBid</a>
       <a href="#categories">Categories</a>
-      <a href="#">Buy Now (soon)</a>
+      <a href="#how">How It Works</a>
     </div>
     <div class="footer-col">
       <h4>INFO</h4>
-      <a href="#how">How It Works</a>
-      <a href="#shipping">Shipping</a>
-      <a href="#">Terms</a>
+      <a href="#shipping">Shipping Rates</a>
+      <a href="#">Terms & Conditions</a>
+      <a href="#">About ZyppCart</a>
     </div>
     <div class="footer-col">
       <h4>CONTACT</h4>
-      <a href="mailto:info@zyppcart.com">info@zyppcart.com</a>
+      <a href="mailto:zyppcart@gmail.com">zyppcart@gmail.com</a>
       <a href="#">Mississauga, ON</a>
-      <a href="#">Mon–Fri 9–6 EST</a>
+      <a href="#">Mon–Fri 9am–6pm EST</a>
     </div>
   </div>
   <div class="footer-bottom">
     <span>© 2026 ZYPPCART — REGISTERED CANADIAN BUSINESS</span>
-    <span>🍁 SHIPS COAST TO COAST, NO EXCEPTIONS</span>
+    <span>🍁 SHIPS COAST TO COAST</span>
   </div>
 </footer>
 
